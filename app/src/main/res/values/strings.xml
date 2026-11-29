@@ -4,7 +4,7 @@
 
     <string name="login_username_hint">Username</string>
     <string name="login_password_hint">Password</string>
-    <string name="login_button">Login</string>
+    <string name="login_button_string">Login</string>
 
     <string name="foot_login">Login</string>
     <string name="foot_room">Room</string>

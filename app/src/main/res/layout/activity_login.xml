@@ -74,7 +74,7 @@
                     android:layout_marginTop="36dp"
                     android:background="@drawable/bg_button_green"
                     android:backgroundTint="@null"
-                    android:text="@string/login_button"
+                    android:text="@string/login_button_string"
                     android:textAllCaps="false"
                     android:textColor="@color/white"
                     android:textSize="18sp"
